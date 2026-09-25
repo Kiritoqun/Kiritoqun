@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 🧑‍💻 **I’m currently working on:**<br>exam preparation and my upcoming role at Friedrich Lütze GmbH<br><br>🤝 **I’m looking to collaborate on:**<br>research or student projects related to cybersecurity, networking, or automation systems<br><br>🧠 **I’m looking for help with:**<br>understanding attack vectors and improving penetration testing skills<br><br>🌱 **I’m currently learning:**<br>the fundamentals and practical applications of IT security, cryptography, and secure system design<br><br>💬 **Ask me about:**<br>protecting systems - and snacks<br><br>⚡ **Fun fact:**<br>I’m not a formal leader, but I naturally guide my team towards success
 
 
