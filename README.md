@@ -13,7 +13,6 @@ I study IT Security at Hochschule Esslingen. Right now I'm digging into the secu
 - **Help me with** understanding attack vectors and getting better at penetration testing
 - **Fun fact:** I'm not a formal leader, but I naturally guide my team towards success
 
-
 ## Tech stack
 
 **Languages**<br>

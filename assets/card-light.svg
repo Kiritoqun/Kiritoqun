@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" role="img" aria-labelledby="t d">
 <title id="t">Max Ulrich-Ziska, IT Security student</title>
-<desc id="d">study: IT Security @ Hochschule Esslingen; focus: Security of AI systems and MCP servers; learning: Pentesting, cryptography, secure design; building: Games in Godot, web apps in PHP and JS; code: Python, C, C++, Java, JavaScript, PHP; ask me: Protecting systems - and snacks</desc>
+<desc id="d">study: IT Security @ Hochschule Esslingen; focus: Security of AI systems and MCP servers; learning: Pentesting, cryptography, secure design; building: Games, web apps, web design and more; ask me: Protecting systems - and snacks</desc>
 <style>
 text{font:15px ui-monospace,SFMono-Regular,"SF Mono",Consolas,"Liberation Mono",Menlo,monospace;fill:#1f2328}
 .n{font-size:21px}.b{font-weight:700}.k{fill:#1a7f37}.a{fill:#0969da}.d{fill:#59636e}.s{font-size:13px;fill:#59636e}
@@ -15,8 +15,7 @@ text{font:15px ui-monospace,SFMono-Regular,"SF Mono",Consolas,"Liberation Mono",
 <text x="274" y="160" class="k">study</text><text x="366" y="160">IT Security @ Hochschule Esslingen</text>
 <text x="274" y="185" class="k">focus</text><text x="366" y="185">Security of AI systems and MCP servers</text>
 <text x="274" y="210" class="k">learning</text><text x="366" y="210">Pentesting, cryptography, secure design</text>
-<text x="274" y="235" class="k">building</text><text x="366" y="235">Games in Godot, web apps in PHP and JS</text>
-<text x="274" y="260" class="k">code</text><text x="366" y="260">Python, C, C++, Java, JavaScript, PHP</text>
-<text x="274" y="285" class="k">ask me</text><text x="366" y="285">Protecting systems - and snacks</text>
-<rect class="cur" x="274" y="301" width="9" height="17" fill="#0969da"/>
+<text x="274" y="235" class="k">building</text><text x="366" y="235">Games, web apps, web design and more</text>
+<text x="274" y="260" class="k">ask me</text><text x="366" y="260">Protecting systems - and snacks</text>
+<rect class="cur" x="274" y="276" width="9" height="17" fill="#0969da"/>
 </svg>
