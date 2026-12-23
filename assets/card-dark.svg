@@ -15,8 +15,7 @@ text{font:15px ui-monospace,SFMono-Regular,"SF Mono",Consolas,"Liberation Mono",
 <text x="274" y="160" class="k">study</text><text x="366" y="160">IT Security @ Hochschule Esslingen</text>
 <text x="274" y="185" class="k">focus</text><text x="366" y="185">Security of AI systems and MCP servers</text>
 <text x="274" y="210" class="k">learning</text><text x="366" y="210">Pentesting, cryptography, secure design</text>
-<text x="274" y="235" class="k">building</text><text x="366" y="235">Games in Godot, web apps in PHP and JS</text>
-<text x="274" y="260" class="k">code</text><text x="366" y="260">Python, C, C++, Java, JavaScript, PHP</text>
+<text x="274" y="235" class="k">building</text><text x="366" y="235">Games, web apps, web design and more</text>
 <text x="274" y="285" class="k">ask me</text><text x="366" y="285">Protecting systems - and snacks</text>
 <rect class="cur" x="274" y="301" width="9" height="17" fill="#58a6ff"/>
 </svg>
