@@ -13,14 +13,6 @@ I study IT Security at Hochschule Esslingen. Right now I'm digging into the secu
 - **Help me with** understanding attack vectors and getting better at penetration testing
 - **Fun fact:** I'm not a formal leader, but I naturally guide my team towards success
 
-## Projects
-
-| Project | What it is | Built with |
-| :-- | :-- | :-- |
-| [**crossy_road**](https://github.com/Kiritoqun/crossy_road) | Crossy Road clone with rising scroll speed and a saved high score | Python, Pygame |
-| [**sink-ship**](https://github.com/Kiritoqun/sink-ship) | Battleship in the browser against a server opponent, with manual or automatic ship placement | JavaScript, HTML, CSS |
-
-Most of my newer work, mainly Godot games and web apps, lives in private repositories.
 
 ## Tech stack
 
