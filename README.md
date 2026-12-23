@@ -15,16 +15,6 @@ I study IT Security at Hochschule Esslingen. Right now I'm digging into the secu
 
 ## Tech stack
 
-**Languages**<br>
-![Python](https://img.shields.io/badge/Python-21262d?style=flat-square&logo=python&logoColor=4B8BBE)
-![C](https://img.shields.io/badge/C-21262d?style=flat-square&logo=c&logoColor=A8B9CC)
-![C++](https://img.shields.io/badge/C++-21262d?style=flat-square&logo=cplusplus&logoColor=659AD2)
-![Java](https://img.shields.io/badge/Java-21262d?style=flat-square&logo=openjdk&logoColor=ED8B00)
-![JavaScript](https://img.shields.io/badge/JavaScript-21262d?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![PHP](https://img.shields.io/badge/PHP-21262d?style=flat-square&logo=php&logoColor=8892BF)
-![GDScript](https://img.shields.io/badge/GDScript-21262d?style=flat-square&logo=godotengine&logoColor=478CBF)
-![LaTeX](https://img.shields.io/badge/LaTeX-21262d?style=flat-square&logo=latex&logoColor=00A0A0)
-
 **Tools and platforms**<br>
 ![Git](https://img.shields.io/badge/Git-21262d?style=flat-square&logo=git&logoColor=F05033)
 ![GitHub](https://img.shields.io/badge/GitHub-21262d?style=flat-square&logo=github&logoColor=white)
